@@ -3,3 +3,18 @@ html {
     width: 100%;
   }
   
+h3{
+  background-color: green;
+}
+
+.h3_blue{
+  background-color: blue;
+}
+
+.h3_red{
+  background-color: red;
+}
+
+body{
+  background-color: gray;
+}
